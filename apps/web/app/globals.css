@@ -1,4 +1,10 @@
-:root {
+@import "tailwindcss";
+html,
+body {
+  @apply bg-gray-950 text-white min-h-screen;
+  background-color: rgb(3 7 18); /* fallback khi Tailwind chưa load */
+}
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -47,4 +53,4 @@ a {
   .imgDark {
     display: unset;
   }
-}
+} */
